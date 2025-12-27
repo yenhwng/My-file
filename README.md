@@ -1,0 +1,1 @@
+This is a file management application on Android, helping users monitor memory capacity, classify files and manage folders (edit names, add, delete, compress, decompress, move, copy files). For details, see file miniProject.docx
