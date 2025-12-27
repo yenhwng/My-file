@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_rename"
+        android:title="@string/renameFile"
+        android:visible="true"
+        app:showAsAction="ifRoom" />
+    <item android:id="@+id/action_delete" android:title="@string/deleteFile"
+        app:showAsAction="ifRoom"/>
+    <item android:id="@+id/action_details" android:title="@string/detailFile"
+        android:visible="true"
+        app:showAsAction="ifRoom"/>
+    <item android:id="@+id/action_copy" android:title="Copy"
+        app:showAsAction="ifRoom"/>
+    <item android:id="@+id/action_move" android:title="Move"
+        app:showAsAction="ifRoom"/>
+
+</menu>

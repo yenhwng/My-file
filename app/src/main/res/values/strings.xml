@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">My file</string>
+    <string name="btnBack">Back</string>
+    <string name="currentPath">Đường dẫn hiện tại</string>
+    <string name="btnHome">Home</string>
+    <string name="btnStorage">Storage</string>
+    <string name="storageInfo">Storage: ... </string>
+    <string name="filter">filter</string>
+    <string name="addNewFolder">Add Folder</string>
+    <string name="renameFile">Rename</string>
+    <string name="deleteFile">Delete</string>
+    <string name="fileName">File name</string>
+    <string name="fileEdit">More</string>
+    <string name="detailFile">Detail</string>
+    <string name="modList">Defaul view list</string>
+    <string name="fileicon">File icon</string>
+    <string name="filetxt">filename.txt</string>
+    <string name="fileMore">More options</string>
+    <string name="copyFile">copy</string>
+    <string name="moveFile">move</string>
+<!--    <string name="fileDntExist">File does not exist</string>-->
+</resources>
